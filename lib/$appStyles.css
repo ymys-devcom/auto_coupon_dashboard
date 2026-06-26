@@ -1,0 +1,13 @@
+:root {
+--retool-canvas-max-width: 1600px !important;
+}
+
+/*fix table header to be flexible*/
+div[data-row-index="-1"]{
+  height:80px !important;
+}
+
+span[data-testid*="HeaderCellContents"]{
+  text-wrap: wrap !important;
+}
+/*fix end*/

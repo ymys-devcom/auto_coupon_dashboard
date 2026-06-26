@@ -1,0 +1,1 @@
+CALL frAcIgnore30d({{ItemID}}, {{ItemTable}}, {{SKU}}, {{CouponID}})

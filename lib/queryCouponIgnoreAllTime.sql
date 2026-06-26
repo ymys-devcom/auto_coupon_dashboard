@@ -1,0 +1,1 @@
+CALL frAcIgnoreAllTime({{ItemID}}, {{ItemTable}}, {{SKU}}, {{CouponID}})

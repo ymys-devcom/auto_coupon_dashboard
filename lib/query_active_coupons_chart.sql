@@ -1,0 +1,1 @@
+CALL frAcActiveCouponsChart({{ DateFrom }}, {{ DateTo }})

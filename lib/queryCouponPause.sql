@@ -1,0 +1,1 @@
+CALL frUpdateCouponsStatusPaused({{CouponID}})

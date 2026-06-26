@@ -1,0 +1,1 @@
+CALL frAcAccretiveProfitChart({{ DateFrom }}, {{ DateTo }})

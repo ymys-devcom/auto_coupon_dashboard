@@ -1,0 +1,1 @@
+CALL frAcAccretiveProfitSum({{ DateFrom }}, {{ DateTo }})

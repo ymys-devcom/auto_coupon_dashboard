@@ -1,0 +1,177 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "1329dade-eeca-11ef-b88b-8bbb9149231b",
+  "appTemplate": {
+    "urlFragmentDefinitions": [
+      {
+        "ordered": [
+          {
+            "name": "suggested"
+          },
+          {
+            "value": "{{ saveSuggestedFilter.value ? btoa(JSON.stringify(saveSuggestedFilter.value)) : null}}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "active"
+          },
+          {
+            "value": "{{ saveActiveFilter.value ? btoa(JSON.stringify(saveActiveFilter.value)) : null}}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "archive"
+          },
+          {
+            "value": "{{ saveArchiveFilter.value ? btoa(JSON.stringify(saveArchiveFilter.value)) : null}}"
+          }
+        ]
+      }
+    ],
+    "appThemeId": "custom",
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "pageCodeFolders": {
+      "object": {
+        "query_coupons": {
+          "array": []
+        },
+        "spacer3": {
+          "array": []
+        },
+        "QueryCouponApprove": {
+          "array": []
+        },
+        "queryCouponApprove": {
+          "array": []
+        },
+        "queryCouponPause": {
+          "array": []
+        },
+        "query_system_code_get_value": {
+          "array": []
+        },
+        "query_lookbackdays": {
+          "array": []
+        },
+        "query_maxdays": {
+          "array": []
+        },
+        "queryMinProfitMargin": {
+          "array": []
+        },
+        "queryMaxDays": {
+          "array": []
+        },
+        "queryLookbackDays": {
+          "array": []
+        },
+        "queryWSgetProduct": {
+          "array": []
+        },
+        "textInput1": {
+          "array": []
+        },
+        "query_suggested": {
+          "array": []
+        },
+        "query_active": {
+          "array": []
+        },
+        "query_archive": {
+          "array": []
+        },
+        "queryCouponIgnore": {
+          "array": []
+        },
+        "queryCouponIgnore30d": {
+          "array": []
+        },
+        "queryCouponIgnoreAllTime": {
+          "array": []
+        },
+        "queryTotalAccretiveProfit": {
+          "array": []
+        },
+        "query_total_accretive_profit": {
+          "array": []
+        },
+        "query_count_by_approved": {
+          "array": []
+        },
+        "query_approved_ac": {
+          "array": []
+        },
+        "query_paused_ac": {
+          "array": []
+        },
+        "query_pending_ac": {
+          "array": []
+        },
+        "query_chart_accretive_profit": {
+          "array": []
+        },
+        "query_accretive_profit_chart": {
+          "array": []
+        },
+        "query_active_coupons_chart": {
+          "array": []
+        }
+      }
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "pageLoadValueOverrides": [
+      {
+        "ordered": [
+          {
+            "name": "saveSuggestedFilter.value"
+          },
+          {
+            "value": "{{ urlparams.hash.suggested \n    ? (() => { try { return JSON.parse(atob(urlparams.hash.suggested)) } catch { return null } })() \n    : null }}\n"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "saveActiveFilter.value"
+          },
+          {
+            "value": "{{ urlparams.hash.active\n    ? (() => { try { return JSON.parse(atob(urlparams.hash.active)) } catch { return null } })() \n    : null }}\n"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "saveArchiveFilter.value"
+          },
+          {
+            "value": "{{ urlparams.hash.archive\n    ? (() => { try { return JSON.parse(atob(urlparams.hash.archive)) } catch { return null } })() \n    : null }}\n"
+          }
+        ]
+      }
+    ],
+    "isFetching": true,
+    "appThemeName": "Custom app theme",
+    "version": "3.334.0",
+    "responsiveLayoutDisabled": true,
+    "loadingIndicatorsDisabled": true
+  }
+}

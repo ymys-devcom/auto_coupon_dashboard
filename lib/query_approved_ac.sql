@@ -1,0 +1,1 @@
+CALL frAcCountCouponsByStatus({{Status}})

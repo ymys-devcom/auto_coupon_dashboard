@@ -1,0 +1,581 @@
+{
+  "barChart2": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "cba8d",
+    "height": 7.6,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 12,
+        "widthType": "fill",
+        "width": 572.5,
+        "height": 456
+      }
+    }
+  },
+  "dateRange": {
+    "type": "stack",
+    "container": "group2",
+    "subcontainer": "00030",
+    "row": 7.8,
+    "height": 0.2,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "group1": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "cba8d",
+    "row": 15.2,
+    "height": 3.8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 11,
+        "widthType": "fixed",
+        "width": 700,
+        "height": 112
+      }
+    }
+  },
+  "group2": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "cba8d",
+    "row": 19,
+    "height": 3.8,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 10,
+        "widthType": "auto",
+        "width": 305,
+        "height": 32
+      }
+    }
+  },
+  "group3": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "b831d",
+    "height": 3.8,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 700,
+        "height": 32
+      }
+    }
+  },
+  "group4": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "b831d",
+    "row": 4.4,
+    "height": 3.8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 32
+      }
+    }
+  },
+  "group5": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "4cddd",
+    "row": 4.4,
+    "height": 3.8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 6,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 32
+      }
+    }
+  },
+  "group6": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "4cddd",
+    "height": 3.8,
+    "width": 6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 700,
+        "height": 32
+      }
+    }
+  },
+  "link1": {
+    "container": "linkCard13",
+    "subcontainer": "01a7c",
+    "row": 0.8,
+    "height": 0.6,
+    "width": 11,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "link2": {
+    "container": "linkCard14",
+    "subcontainer": "01a7c",
+    "row": 0.8,
+    "height": 0.6,
+    "width": 11
+  },
+  "linkCard10": {
+    "type": "stack",
+    "container": "group6",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 2,
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "linkCard11": {
+    "type": "stack",
+    "container": "group6",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 4,
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "linkCard12": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "00030",
+    "height": 2.8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 251.75,
+        "height": 104
+      }
+    }
+  },
+  "linkCard13": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 3,
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 167.83333333333334,
+        "height": 8
+      }
+    }
+  },
+  "linkCard14": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 5,
+    "height": 0.2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": 251.75,
+        "height": 8
+      }
+    }
+  },
+  "linkCard5": {
+    "type": "stack",
+    "container": "group3",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "linkCard7": {
+    "type": "stack",
+    "container": "group3",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 2,
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "linkCard8": {
+    "type": "stack",
+    "container": "group3",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "col": 4,
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "linkCard9": {
+    "type": "stack",
+    "container": "group6",
+    "subcontainer": "00030",
+    "row": 3.8,
+    "height": 0.2,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 117,
+        "height": 80
+      }
+    }
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "segmentedRange": {
+    "type": "stack",
+    "container": "group2",
+    "subcontainer": "00030",
+    "height": 0.8,
+    "width": 4,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 327.95182291666663,
+        "height": 56
+      }
+    }
+  },
+  "spacer1": {
+    "row": 0.4,
+    "height": 1,
+    "width": 12
+  },
+  "spacer2": {
+    "row": 2,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer6": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "b831d",
+    "row": 4,
+    "height": 0.4,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 8,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 16
+      }
+    }
+  },
+  "spacer7": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "b831d",
+    "row": 8.8,
+    "height": 0.4,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 7,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 16
+      }
+    }
+  },
+  "statistic10": {
+    "container": "linkCard11",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "statistic11": {
+    "container": "linkCard12",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "statistic12": {
+    "container": "linkCard13",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "statistic13": {
+    "container": "linkCard14",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "statistic4": {
+    "container": "linkCard5",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "statistic6": {
+    "container": "linkCard7",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "statistic7": {
+    "container": "linkCard8",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "statistic8": {
+    "container": "linkCard9",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "statistic9": {
+    "container": "linkCard10",
+    "subcontainer": "01a7c",
+    "height": 0.8,
+    "width": 12
+  },
+  "switch1": {
+    "type": "stack",
+    "container": "group4",
+    "subcontainer": "00030",
+    "row": 8.2,
+    "col": 9,
+    "height": 0.6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "auto",
+        "width": "100px",
+        "height": 24
+      }
+    }
+  },
+  "switch2": {
+    "type": "stack",
+    "container": "group5",
+    "subcontainer": "00030",
+    "row": 6.4,
+    "col": 9,
+    "height": 0.6,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "auto",
+        "width": "100px",
+        "height": 24
+      }
+    }
+  },
+  "tabbedContainer1": {
+    "row": 2.4,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "table2": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "b831d",
+    "row": 9.2,
+    "height": 16,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 3,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 640
+      }
+    }
+  },
+  "table3": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "4cddd",
+    "row": 8.6,
+    "height": 16,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 9,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 640
+      }
+    }
+  },
+  "table4": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "6cbca",
+    "row": 1.8,
+    "height": 16,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 5,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 640
+      }
+    }
+  },
+  "tabs1": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "rowGroup": "header",
+    "subcontainer": "b831d",
+    "height": 0.8,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 913,
+        "height": 32
+      }
+    }
+  },
+  "text1": {
+    "row": 1.4,
+    "height": 0.6,
+    "width": 8
+  },
+  "textInput1": {
+    "type": "stack",
+    "container": "group4",
+    "subcontainer": "00030",
+    "row": 8.2,
+    "height": 0.2,
+    "width": 9,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "textInput2": {
+    "type": "stack",
+    "container": "group5",
+    "subcontainer": "00030",
+    "row": 6.4,
+    "height": 0.2,
+    "width": 9,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": "100px",
+        "height": 8
+      }
+    }
+  },
+  "textInput3": {
+    "type": "stack",
+    "container": "tabbedContainer1",
+    "subcontainer": "6cbca",
+    "row": 0.4,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 4,
+        "widthType": "fixed",
+        "width": 1358,
+        "height": 8
+      }
+    }
+  }
+}
